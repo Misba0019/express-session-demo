@@ -7,7 +7,7 @@ A small Node.js + Express project demonstrating basic **session management** wit
 ## Key Features
 
 - Tracks user visit count and last visit time.
-- Registers a username in the session via query string.
+- Registers a username through query string and stores it in the session.
 - Greets the user with stored session data.
 - Handles missing session cases gracefully.
 
@@ -21,11 +21,10 @@ A small Node.js + Express project demonstrating basic **session management** wit
 
 ---
 
-## Learning Outcomes
-
-- Configure and use `express-session`.
-- Manage user state across requests.
-- Implement simple error handling in session-based routes.
+## Technologies Used
+- Node.js  
+- Express.js  
+- express-session 
 
 ---
 
@@ -36,9 +35,23 @@ A small Node.js + Express project demonstrating basic **session management** wit
 npm install
 ```
 
-3. Start the Server
+2. Start the Server
 ```bash
 node index.js
 ```
 
-Open `http://localhost:3000/viewcount` in your browser.
+3. Open `http://localhost:3000/viewcount` in your browser.
+
+---
+
+## Learning Outcomes
+
+- Configure and use `express-session`.
+- Manage user state across requests.
+- Implement simple error handling in session-based routes.
+
+---
+
+## License
+
+This project is licensed under MIT LICENSE - see the [LICENSE](LICENSE) file for details.
